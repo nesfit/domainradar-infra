@@ -7,6 +7,8 @@ This repository contains a Docker Compose setup for a complete DomainRadar testi
 
 The [*compose.yml*](./compose.yml) Compose file provides several services assigned to several profiles.
 
+For the optional THOR benign sampler, see the [PostgreSQL setup and verification runbook](./postgres/thor-benign-sampler.md).
+
 ## Services with exposed ports
 
 - _kafka1_, the first Kafka broker:
